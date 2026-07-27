@@ -1,0 +1,79 @@
+Request
+
+{
+  "_tool_call_id": "toolu_011Zk1DBTyy7QtxGSihV3CFk",
+  "code": "html = '''<!DOCTYPE html>
+<html lang=\"fr\">
+<head>
+<meta charset=\"UTF-8\">
+<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">
+<title>Portfolio - Diosdado Juan Tutumu Gemma Nyama</title>
+<link rel=\"stylesheet\" href=\"style.css\">
+</head>
+<body>
+
+<header>
+  <div class=\"container\">
+    <h1>Diosdado Juan Tutumu Gemma Nyama</h1>
+    <p>Développeur Web | Futur développeur d'applications</p>
+  </div>
+</header>
+
+<nav>
+  <a href=\"#apropos\">A propos</a>
+  <a href=\"#competences\">Compétences</a>
+  <a href=\"#projets\">Projets</a>
+  <a href=\"#contact\">Contact</a>
+</nav>
+
+<section id=\"apropos\" class=\"section\">
+  <div class=\"container\">
+    <h2>Présentation personnelle</h2>
+    <p>Je m'appelle Diosdado Juan Tutumu Gemma Nyama. Je suis passionné par le développement web
+    et je souhaite également me former à la création d'applications. J'aime construire des sites
+    modernes, propres et responsives.</p>
+  </div>
+</section>
+
+<section id=\"competences\" class=\"section alt\">
+  <div class=\"container\">
+    <h2>Compétences</h2>
+    <div class=\"skills\">
+      <div class=\"skill-card\">
+        <h3>HTML5</h3>
+        <p>Structuration sémantique de pages web.</p>
+      </div>
+      <div class=\"skill-card\">
+        <h3>CSS3</h3>
+        <p>Mise en page, responsive design et animations simples.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id=\"projets\" class=\"section\">
+  <div class=\"container\">
+    <h2>Projets</h2>
+    <div class=\"project-card\">
+      <h3>Site de vente en ligne (projet personnel)</h3>
+      <p>Un site type e-commerce développé pour m'entrainer, presentant des produits fictifs,
+      sans lancement officiel. Objectif: pratiquer la mise en page et l'organisation d'un site
+      de vente en ligne.</p>
+    </div>
+  </div>
+</section>
+
+<section id=\"contact\" class=\"section alt\">
+  <div class=\"container\">
+    <h2>Contact</h2>
+    <p>Email: diosdado.juan00@gmail.com</p>
+  </div>
+</section>
+
+<footer>
+  <p>&#169; 2026 Diosdado Juan Tutumu Gemma Nyama</p>
+</footer>
+
+</body>
+</html>'''
+
