@@ -1,31 +1,29 @@
-{
-  "_tool_call_id": "toolu_011Zk1DBTyy7QtxGSihV3CFk",
-  "code": "html = '''<!DOCTYPE html>
-<html lang=\"fr\">
+<!DOCTYPE html>
+<html lang="fr">
 <head>
-<meta charset=\"UTF-8\">
-<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">
-<title>Portfolio - Diosdado Juan Tutumu Nguema Nchama </title>
-<link rel=\"stylesheet\" href=\"style.css\">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Diosdado Juan Tutumu Gemma Nyama</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-  <div class=\"container\">
+  <div class="container">
     <h1>Diosdado Juan Tutumu Gemma Nyama</h1>
     <p>Développeur Web | Futur développeur d'applications</p>
   </div>
 </header>
 
 <nav>
-  <a href=\"#apropos\">A propos</a>
-  <a href=\"#competences\">Compétences</a>
-  <a href=\"#projets\">Projets</a>
-  <a href=\"#contact\">Contact</a>
+  <a href="#apropos">A propos</a>
+  <a href="#competences">Compétences</a>
+  <a href="#projets">Projets</a>
+  <a href="#contact">Contact</a>
 </nav>
 
-<section id=\"apropos\" class=\"section\">
-  <div class=\"container\">
+<section id="apropos" class="section">
+  <div class="container">
     <h2>Présentation personnelle</h2>
     <p>Je m'appelle Diosdado Juan Tutumu Gemma Nyama. Je suis passionné par le développement web
     et je souhaite également me former à la création d'applications. J'aime construire des sites
@@ -33,15 +31,15 @@
   </div>
 </section>
 
-<section id=\"competences\" class=\"section alt\">
-  <div class=\"container\">
+<section id="competences" class="section alt">
+  <div class="container">
     <h2>Compétences</h2>
-    <div class=\"skills\">
-      <div class=\"skill-card\">
+    <div class="skills">
+      <div class="skill-card">
         <h3>HTML5</h3>
         <p>Structuration sémantique de pages web.</p>
       </div>
-      <div class=\"skill-card\">
+      <div class="skill-card">
         <h3>CSS3</h3>
         <p>Mise en page, responsive design et animations simples.</p>
       </div>
@@ -49,10 +47,10 @@
   </div>
 </section>
 
-<section id=\"projets\" class=\"section\">
-  <div class=\"container\">
+<section id="projets" class="section">
+  <div class="container">
     <h2>Projets</h2>
-    <div class=\"project-card\">
+    <div class="project-card">
       <h3>Site de vente en ligne (projet personnel)</h3>
       <p>Un site type e-commerce développé pour m'entrainer, presentant des produits fictifs,
       sans lancement officiel. Objectif: pratiquer la mise en page et l'organisation d'un site
@@ -61,8 +59,8 @@
   </div>
 </section>
 
-<section id=\"contact\" class=\"section alt\">
-  <div class=\"container\">
+<section id="contact" class="section alt">
+  <div class="container">
     <h2>Contact</h2>
     <p>Email: diosdado.juan00@gmail.com</p>
   </div>
@@ -73,107 +71,4 @@
 </footer>
 
 </body>
-</html>'''
-
-css = '''* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-}
-
-body {
-  background-color: #f4f6f8;
-  color: #1a2b4c;
-}
-
-header {
-  background-color: #0a1f44;
-  color: white;
-  padding: 40px 20px;
-  text-align: center;
-}
-
-header p {
-  margin-top: 10px;
-  color: #d4af37;
-  font-size: 1.1em;
-}
-
-nav {
-  background-color: #ffffff;
-  display: flex;
-  justify-content: center;
-  gap: 30px;
-  padding: 15px;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-  flex-wrap: wrap;
-}
-
-nav a {
-  text-decoration: none;
-  color: #0a1f44;
-  font-weight: bold;
-}
-
-nav a:hover {
-  color: #d4af37;
-}
-
-.container {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 20px;
-}
-
-.section {
-  padding: 60px 20px;
-}
-
-.section.alt {
-  background-color: #e9edf2;
-}
-
-h2 {
-  color: #0a1f44;
-  margin-bottom: 20px;
-  border-bottom: 3px solid #d4af37;
-  display: inline-block;
-  padding-bottom: 5px;
-}
-
-.skills {
-  display: flex;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-
-.skill-card, .project-card {
-  background: white;
-  padding: 20px;
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-  flex: 1;
-  min-width: 200px;
-}
-
-footer {
-  background-color: #0a1f44;
-  color: white;
-  text-align: center;
-  padding: 20px;
-}
-
-@media (max-width: 600px) {
-  nav {
-    gap: 15px;
-  }
-  .skills {
-    flex-direction: column;
-  }
-}
-'''
-print(len(html), len(css))
-"
-}
-Response
+</html>
