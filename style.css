@@ -1,4 +1,4 @@
-css = '''* {
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -95,10 +95,3 @@ footer {
     flex-direction: column;
   }
 }
-'''
-print(len(html), len(css))
-"
-}
-Response
-
-2009 1316
